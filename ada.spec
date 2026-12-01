@@ -3,7 +3,7 @@
 %define devname %mklibname ada -d
 
 Name: ada
-Version: 4.0.0
+Version: 4.1.1
 Release: 1
 Source0: https://github.com/ada-url/ada/archive/refs/tags/v%{version}.tar.gz
 Summary: C++ URL parser library
